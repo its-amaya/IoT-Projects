@@ -1,7 +1,7 @@
 # IoT-Projects
 
-# Bem-vindo ao meu Projeto!
+# Bem-vindo ao nosso Projeto!
 
-Nosso projeto consiste em criarmos um sistmea utilizando ESP32 para detectarmos vazamentos de gases em ambientes para identificar os riscos.
+Nosso projeto consiste em  um sistema utilizando ESP32 que detecta vazamentos de gases em ambientes, ajudando a identificar poss riscos.
 
 **[Clique aqui para acessar a página inicial do nosso projeto](./index.html)**
